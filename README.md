@@ -41,7 +41,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/al-safar-travel.git
+git clone https://github.com/soummarin/al-safar-travel.git
 cd al-safar-travel
 ```
 
