@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "packages": "Offres",
+    "booking": "Réservation",
+    "guide": "Guide Omra",
+    "about": "À Propos",
+    "contact": "Contact",
+    "bookNow": "Réserver"
+  },
+  "hero": {
+    "bismillah": "بسم الله الرحمن الرحيم",
+    "title1": "Votre Voyage Sacré",
+    "title2": "Commence Ici",
+    "subtitle": "Vivez une expérience Omra et Hajj fluide avec des forfaits premium, un accompagnement expert et une prise en charge exceptionnelle.",
+    "btnBook": "Réserver Votre Omra",
+    "btnPackages": "Voir Les Forfaits"
+  },
+  "features": {
+    "title": "Pourquoi Choisir Al-Safar Travel",
+    "subtitle": "Nous nous engageons à offrir une expérience de pèlerinage exceptionnelle.",
+    "f1Title": "Agréée & De Confiance",
+    "f1Desc": "Agréée par le Ministère du Hajj avec plus de 15 ans d'expérience.",
+    "f2Title": "Plus De 5 000 Pèlerins",
+    "f2Desc": "Des milliers de pèlerins nous font confiance pour leur voyage spirituel.",
+    "f3Title": "Service Premium",
+    "f3Desc": "De l'économique au VIP, nous assurons votre confort à chaque étape.",
+    "f4Title": "Assistance 24/7",
+    "f4Desc": "Une assistance permanente tout au long de votre parcours."
+  },
+  "packagesSection": {
+    "title": "Nos Forfaits Omra",
+    "subtitle": "Choisissez parmi nos forfaits conçus pour chaque budget et préférence.",
+    "viewAll": "Voir Tous Les Forfaits"
+  },
+  "banner": {
+    "title": "Visite De La Mosquée Du Prophète",
+    "subtitle": "Tous nos forfaits incluent la visite de Médine avec des tours guidés (Ziyarates)."
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Pèlerins",
+    "subtitle": "Expériences réelles de nos clients fidèles.",
+    "t1Text": "Al-Safar Travel a rendu notre Omra inoubliable ! Tout était parfaitement organisé.",
+    "t1Name": "Ahmed Al-Rachid",
+    "t2Text": "Un service très professionnel du début à la fin. L'hôtel était excellent.",
+    "t2Name": "Fatima Hassan",
+    "t3Text": "La meilleure expérience Omra que nous ayons eue. Nous repartirons avec eux !",
+    "t3Name": "Omar Siddiqui"
+  },
+  "cta": {
+    "title": "Prêt À Commencer Votre Voyage ?",
+    "subtitle": "Réservez votre Omra aujourd'hui et faites le premier pas vers une expérience spirituelle qui changera votre vie.",
+    "btn": "Réserver Maintenant"
+  },
+  "packageDetails": {
+    "person": "/ personne",
+    "servicesIncluded": "Services Inclus",
+    "bookThis": "Réserver Ce Forfait",
+    "duration": "Durée :",
+    "hotel": "Hôtel :",
+    "transport": "Transport :",
+    "tags": {
+      "MostPopular": "Très Populaire",
+      "Premium": "Premium",
+      "Limited": "Limité"
+    }
+  },
+  "common": {
+    "currency": "DA"
+  },
+  "services": {
+    "Visa Processing": "Procédures de Visa",
+    "Airport Transfers": "Transferts Aéroport",
+    "Guided Ziyarat": "Ziyarates Guidées",
+    "Breakfast Included": "Petit-Déjeuner Inclus",
+    "24/7 Support": "Assistance 24/7",
+    "Full Ziyarat Tours": "Ziyarates Complètes",
+    "Half Board Meals": "Demi-pension",
+    "Travel Insurance": "Assurance Voyage",
+    "VIP Airport Lounge": "Accès Salon VIP Aéroport",
+    "Private Ziyarat": "Ziyarates Privées",
+    "Full Board Meals": "Pension Complète",
+    "24/7 Personal Assistant": "Assistant Personnel 24/7",
+    "Laundry Service": "Service Blanchisserie",
+    "Iftar & Suhoor": "Iftar & Shour Inclus",
+    "Full Ziyarat": "Ziyarates Incluses",
+    "Special Ramadan Programs": "Programmes Spéciaux Ramadan"
+  },
+  "footer": {
+    "desc": "Votre partenaire de confiance pour le Hajj et la Omra. Nous proposons des services premium depuis l'Algérie pour un voyage inoubliable.",
+    "quickLinks": "Liens Utiles",
+    "contactInfo": "Coordonnées",
+    "officeHours": "Horaires d'Ouverture",
+    "hours1": "Dimanche – Jeudi : 9h00 – 17h00",
+    "hours2": "Vendredi : Fermé",
+    "hours3": "Samedi : 10h00 – 14h00",
+    "rights": "Al-Safar Travel. Tous droits réservés."
+  },
+  "booking": {
+    "title": "Réservez Votre Omra",
+    "subtitle": "Remplissez le formulaire ci-dessous et notre équipe vous recontactera avec une confirmation.",
+    "successTitle": "Demande Reçue !",
+    "successDesc": "Merci pour votre demande. Notre équipe d'Alger vous contactera sous 24h.",
+    "errFields": "Veuillez remplir tous les champs obligatoires.",
+    "fullName": "Nom Complet *",
+    "email": "Email *",
+    "phone": "Téléphone *",
+    "selectPackage": "Sélectionnez Un Forfait *",
+    "choosePackage": "Choisir un forfait",
+    "travelDate": "Date De Voyage Souhaitée *",
+    "travelers": "Nombre De Voyageurs",
+    "notes": "Notes / Demandes Spéciales",
+    "notesPlaceholder": "Vos requêtes...",
+    "btnSubmit": "Soumettre la Réservation"
+  },
+  "guide": {
+    "title": "Guide de la Omra",
+    "subtitle": "Un guide étape par étape pour accomplir votre Omra ainsi que des conseils pratiques.",
+    "stepsTitle": "Les Étapes de la Omra",
+    "s1Title": "1. L'Ihram (L'Intention)",
+    "s1Desc": "Entrez en état d'Ihram au Miqat. Formulez votre intention (niyyah) et récitez la Talbiyah.",
+    "s2Title": "2. Le Tawaf",
+    "s2Desc": "Faites sept tours autour de la Kaaba (dans le sens inverse des aiguilles d'une montre) en commençant par la Pierre Noire.",
+    "s3Title": "3. Le Sa'i",
+    "s3Desc": "Marchez sept fois entre les monts Safa et Marwah en mémoire de la quête d'eau de Hajar.",
+    "s4Title": "4. Halq / Taqsir",
+    "s4Desc": "Les hommes doivent raser (Halq) ou raccourcir (Taqsir) leurs cheveux. Les femmes coupent une petite mèche.",
+    "tipsTitle": "Conseils Pratiques",
+    "t1Title": "Voyagez Léger",
+    "t1Desc": "Prenez des chaussures de marche confortables et vos médicaments essentiels.",
+    "t2Title": "Connaissez votre Miqat",
+    "t2Desc": "Depuis l'Algérie, préparez votre Ihram (à bord de l'avion ou avant selon votre vol).",
+    "t3Title": "Restez Hydraté",
+    "t3Desc": "Buvez beaucoup d'eau de Zamzam et abritez-vous du soleil.",
+    "t4Title": "Santé",
+    "t4Desc": "Vérifiez vos vaccins et prenez une petite trousse de secours."
+  },
+  "about": {
+    "title": "À Propos d'Al-Safar Travel",
+    "subtitle": "Votre partenaire de confiance pour les voyages sacrés en Algérie.",
+    "storyTitle": "Notre Histoire",
+    "p1": "Al-Safar Travel a vu le jour avec une mission simple : rendre l'expérience du Hajj et de la Omra accessible, confortable et enrichissante spirituellement pour chaque Algérien.",
+    "p2": "Au fil des années, nous avons accompagné plus de 5000 pèlerins. Notre équipe locale à Alger et nos guides en Arabie œuvrent sans relâche pour votre confort.",
+    "p3": "Agréée par les autorités et partenaire des meilleures compagnies aériennes, nous garantissons un excellent rapport qualité-prix à nos fidèles pèlerins.",
+    "valuesTitle": "Nos Valeurs",
+    "v1Title": "Compassion",
+    "v1Desc": "Nous traitons chaque pèlerin comme un membre de notre famille.",
+    "v2Title": "Excellence",
+    "v2Desc": "Une exigence stricte de qualité et de satisfaction client.",
+    "v3Title": "Intégrité",
+    "v3Desc": "Des tarifs transparents en Dinars sans aucun frais caché.",
+    "v4Title": "Accompagnement",
+    "v4Desc": "Des guides chevronnés pour vous aider dans vos rituels."
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Des questions ? Notre agence à Alger est là pour vous.",
+    "office": "Agence",
+    "phone": "Téléphone",
+    "email": "Email",
+    "chatWhatsApp": "Discuter sur WhatsApp",
+    "errFields": "Veuillez remplir tous les champs obligatoires.",
+    "successTitle": "Message Envoyé !",
+    "successDesc": "Nous reviendrons vers vous très rapidement.",
+    "name": "Nom Complet *",
+    "emailLabel": "Email *",
+    "subject": "Sujet",
+    "message": "Message *",
+    "btnSubmit": "Envoyer Le Message",
+    "address": "Bab Ezzouar, Alger, Algérie",
+    "phoneVal": "+213 550 12 34 56"
+  },
+  "packages": {
+    "economy": {
+      "name": "Omra Économique",
+      "duration": "7 Jours / 6 Nuits",
+      "hotel": "Hôtel 3 Étoiles (500m du Haram)",
+      "transport": "Transfert en Bus Partagé"
+    },
+    "standard": {
+      "name": "Omra Standard",
+      "duration": "10 Jours / 9 Nuits",
+      "hotel": "Hôtel 4 Étoiles (200m du Haram)",
+      "transport": "Bus Climatisé Privé"
+    },
+    "vip": {
+      "name": "Omra VIP",
+      "duration": "12 Jours / 11 Nuits",
+      "hotel": "Hôtel 5 Étoiles (Vue Haram)",
+      "transport": "Véhicule Privé de Luxe"
+    },
+    "ramadan": {
+      "name": "Omra Ramadan",
+      "duration": "14 Jours / 13 Nuits",
+      "hotel": "Hôtel 4 Étoiles (Proche Haram)",
+      "transport": "Bus Climatisé Privé"
+    }
+  }
+}

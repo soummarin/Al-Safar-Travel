@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "Home",
+    "packages": "Packages",
+    "booking": "Booking",
+    "guide": "Umrah Guide",
+    "about": "About Us",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "bismillah": "بسم الله الرحمن الرحيم",
+    "title1": "Your Sacred Journey",
+    "title2": "Begins Here",
+    "subtitle": "Experience a seamless Umrah & Hajj journey with premium packages, expert guidance, and unmatched care.",
+    "btnBook": "Book Your Umrah",
+    "btnPackages": "View Packages"
+  },
+  "features": {
+    "title": "Why Choose Al-Safar Travel",
+    "subtitle": "We are committed to providing an exceptional pilgrimage experience with unmatched service quality.",
+    "f1Title": "Licensed & Trusted",
+    "f1Desc": "Fully licensed by the Ministry of Hajj with 15+ years of experience.",
+    "f2Title": "5,000+ Pilgrims Served",
+    "f2Desc": "Thousands of happy pilgrims trust us for their spiritual journey.",
+    "f3Title": "Premium Service",
+    "f3Desc": "From economy to VIP, we ensure comfort at every step.",
+    "f4Title": "24/7 Support",
+    "f4Desc": "Round-the-clock assistance throughout your journey."
+  },
+  "packagesSection": {
+    "title": "Our Umrah Packages",
+    "subtitle": "Choose from our carefully curated packages designed for every budget and preference.",
+    "viewAll": "View All Packages"
+  },
+  "banner": {
+    "title": "Visit the Prophet's Mosque",
+    "subtitle": "All our packages include Medina visits with guided Ziyarat tours."
+  },
+  "testimonials": {
+    "title": "What Our Pilgrims Say",
+    "subtitle": "Real experiences from our valued customers.",
+    "t1Text": "Al-Safar Travel made our Umrah experience truly unforgettable. Every detail was perfectly arranged.",
+    "t1Name": "Ahmed Al-Rashid",
+    "t2Text": "Professional service from start to finish. The hotel was excellent and the guides were very knowledgeable.",
+    "t2Name": "Fatima Hassan",
+    "t3Text": "Best Umrah experience we've had. Will definitely book with them again for our next trip.",
+    "t3Name": "Omar Siddiqui"
+  },
+  "cta": {
+    "title": "Ready to Begin Your Journey?",
+    "subtitle": "Book your Umrah package today and take the first step towards a life-changing spiritual experience.",
+    "btn": "Book Your Umrah Now"
+  },
+  "packageDetails": {
+    "person": "/ person",
+    "servicesIncluded": "Services Included",
+    "bookThis": "Book This Package",
+    "duration": "Duration:",
+    "hotel": "Hotel:",
+    "transport": "Transport:",
+    "tags": {
+      "MostPopular": "Most Popular",
+      "Premium": "Premium",
+      "Limited": "Limited"
+    }
+  },
+  "common": {
+    "currency": "DA"
+  },
+  "services": {
+    "Visa Processing": "Visa Processing",
+    "Airport Transfers": "Airport Transfers",
+    "Guided Ziyarat": "Guided Ziyarat",
+    "Breakfast Included": "Breakfast Included",
+    "24/7 Support": "24/7 Support",
+    "Full Ziyarat Tours": "Full Ziyarat Tours",
+    "Half Board Meals": "Half Board Meals",
+    "Travel Insurance": "Travel Insurance",
+    "VIP Airport Lounge": "VIP Airport Lounge",
+    "Private Ziyarat": "Private Ziyarat",
+    "Full Board Meals": "Full Board Meals",
+    "24/7 Personal Assistant": "24/7 Personal Assistant",
+    "Laundry Service": "Laundry Service",
+    "Iftar & Suhoor": "Iftar & Suhoor",
+    "Full Ziyarat": "Full Ziyarat",
+    "Special Ramadan Programs": "Special Ramadan Programs"
+  },
+  "footer": {
+    "desc": "Your trusted partner for Umrah and Hajj pilgrimages. We provide premium services to make your spiritual journey memorable.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "officeHours": "Office Hours",
+    "hours1": "Sunday – Thursday: 9AM – 6PM",
+    "hours2": "Friday: Closed",
+    "hours3": "Saturday: 10AM – 2PM",
+    "rights": "Al-Safar Travel. All rights reserved."
+  },
+  "booking": {
+    "title": "Book Your Umrah",
+    "subtitle": "Fill in the form below and our team will get back to you with a confirmation.",
+    "successTitle": "Booking Received!",
+    "successDesc": "Thank you for your booking request. Our team will contact you within 24 hours to confirm your reservation.",
+    "errFields": "Please fill in all required fields.",
+    "fullName": "Full Name *",
+    "email": "Email *",
+    "phone": "Phone *",
+    "selectPackage": "Select Package *",
+    "choosePackage": "Choose a package",
+    "travelDate": "Preferred Travel Date *",
+    "travelers": "Number of Travelers",
+    "notes": "Additional Notes",
+    "notesPlaceholder": "Any special requests...",
+    "btnSubmit": "Submit Booking Request"
+  },
+  "guide": {
+    "title": "Umrah Guide",
+    "subtitle": "A step-by-step guide to performing Umrah along with helpful preparation tips.",
+    "stepsTitle": "Steps of Umrah",
+    "s1Title": "1. Ihram (Intention)",
+    "s1Desc": "Enter the state of Ihram at the Miqat. Make your intention (niyyah) for Umrah and recite the Talbiyah.",
+    "s2Title": "2. Tawaf",
+    "s2Desc": "Perform seven circuits around the Ka'bah in a counter-clockwise direction, starting from the Black Stone corner.",
+    "s3Title": "3. Sa'i",
+    "s3Desc": "Walk seven times between the hills of Safa and Marwah, commemorating Hajar's search for water.",
+    "s4Title": "4. Halq / Taqsir",
+    "s4Desc": "Men shave (Halq) or trim (Taqsir) their hair. Women trim a fingertip-length from their hair.",
+    "tipsTitle": "Preparation Tips",
+    "t1Title": "Pack Light",
+    "t1Desc": "Bring comfortable walking shoes, lightweight clothing, and essential medications.",
+    "t2Title": "Know Your Miqat",
+    "t2Desc": "Research the Miqat point for your route and prepare your Ihram before reaching it.",
+    "t3Title": "Stay Hydrated",
+    "t3Desc": "The weather can be very hot. Drink plenty of Zamzam water and stay in shade when possible.",
+    "t4Title": "Health Precautions",
+    "t4Desc": "Get recommended vaccinations and carry a small first-aid kit with you."
+  },
+  "about": {
+    "title": "About Al-Safar Travel",
+    "subtitle": "Your trusted partner in sacred journeys since 2008.",
+    "storyTitle": "Our Story",
+    "p1": "Founded in 2008, Al-Safar Travel began with a simple mission: to make the Umrah and Hajj experience accessible, comfortable, and spiritually fulfilling for every Muslim.",
+    "p2": "Over 15 years, we've served more than 5,000 pilgrims from around the world. Our team of experienced travel professionals and Islamic scholars work together to ensure your journey is seamless.",
+    "p3": "We are fully licensed by the Ministry of Hajj and Umrah, and our partnerships with top hotels and airlines guarantee the best value for our clients.",
+    "valuesTitle": "Our Values",
+    "v1Title": "Compassion",
+    "v1Desc": "We treat every pilgrim like family, ensuring comfort and care throughout their journey.",
+    "v2Title": "Excellence",
+    "v2Desc": "We strive for the highest standards in service delivery and customer satisfaction.",
+    "v3Title": "Integrity",
+    "v3Desc": "Transparent pricing with no hidden fees. What you see is what you get.",
+    "v4Title": "Guidance",
+    "v4Desc": "Our experienced scholars and guides help you perform your rituals with confidence."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions? We'd love to hear from you. Reach out to us anytime.",
+    "office": "Office",
+    "phone": "Phone",
+    "email": "Email",
+    "chatWhatsApp": "Chat on WhatsApp",
+    "errFields": "Please fill in all required fields.",
+    "successTitle": "Message Sent!",
+    "successDesc": "We'll get back to you within 24 hours.",
+    "name": "Name *",
+    "emailLabel": "Email *",
+    "subject": "Subject",
+    "message": "Message *",
+    "btnSubmit": "Send Message",
+    "address": "Bordj El Kiffan, Algiers, Algeria",
+    "phoneVal": "+213 550 12 34 56"
+  },
+  "packages": {
+    "economy": {
+      "name": "Economy Umrah",
+      "duration": "7 Days / 6 Nights",
+      "hotel": "3-Star Hotel (500m from Haram)",
+      "transport": "Shared Bus Transfers"
+    },
+    "standard": {
+      "name": "Standard Umrah",
+      "duration": "10 Days / 9 Nights",
+      "hotel": "4-Star Hotel (200m from Haram)",
+      "transport": "Private AC Bus"
+    },
+    "vip": {
+      "name": "VIP Umrah",
+      "duration": "12 Days / 11 Nights",
+      "hotel": "5-Star Hotel (Haram View)",
+      "transport": "Private Luxury Vehicle"
+    },
+    "ramadan": {
+      "name": "Ramadan Umrah",
+      "duration": "14 Days / 13 Nights",
+      "hotel": "4-Star Hotel (Near Haram)",
+      "transport": "Private AC Bus"
+    }
+  }
+}
