@@ -53,21 +53,6 @@ npm install
 bun install
 ```
 
-### 3. Configure environment variables
-
-Copy the example file and fill in your Supabase credentials:
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env`:
-
-```env
-VITE_SUPABASE_URL=https://your-project-id.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=your-anon-public-key
-```
-
 You can find these values in your [Supabase Dashboard](https://app.supabase.com) → Project Settings → API.
 
 ### 4. Start the development server
@@ -75,8 +60,6 @@ You can find these values in your [Supabase Dashboard](https://app.supabase.com)
 ```bash
 npm run dev
 ```
-
-Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 ---
 
