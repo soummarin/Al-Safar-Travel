@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { BookOpen, Footprints, Scissors, CircleDot, MapPin, Luggage, User, AlertTriangle } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import { useTranslation } from "react-i18next";
@@ -27,50 +26,46 @@ const Guide = () => {
 
         {/* Steps */}
         <div className="mb-16">
-          <h3 className="font-heading text-2xl font-bold text-foreground mb-6">{t("guide.stepsTitle")}</h3>
-        <div className="space-y-4">
-          {steps.map((s, i) => (
-            <motion.div
-              key={s.title}
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="flex gap-4 p-5 bg-card border border-border rounded-2xl"
-            >
-              <div className="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0">
-                <s.icon className="h-5 w-5 text-primary-foreground" />
+          <h3 className="font-heading text-2xl font-bold text-foreground mb-6">
+            {t("guide.stepsTitle")}
+          </h3>
+          <div className="space-y-4">
+            {steps.map((s) => (
+              <div
+                key={s.title}
+                className="flex gap-4 p-5 bg-card border border-border rounded-2xl hover:border-gold/30 transition-colors"
+              >
+                <div className="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <s.icon className="h-5 w-5 text-primary-foreground" />
+                </div>
+                <div>
+                  <h4 className="font-heading font-semibold text-foreground mb-1">{s.title}</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
+                </div>
               </div>
-              <div>
-                <h4 className="font-heading font-semibold text-foreground mb-1">{s.title}</h4>
-                <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+            ))}
+          </div>
         </div>
 
         {/* Tips */}
         <div>
-          <h3 className="font-heading text-2xl font-bold text-foreground mb-6">{t("guide.tipsTitle")}</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {tips.map((t, i) => (
-            <motion.div
-              key={t.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="p-5 bg-card border border-border rounded-2xl"
-            >
-              <div className="flex items-center gap-3 mb-2">
-                <t.icon className="h-5 w-5 text-gold" />
-                <h4 className="font-heading font-semibold text-foreground">{t.title}</h4>
+          <h3 className="font-heading text-2xl font-bold text-foreground mb-6">
+            {t("guide.tipsTitle")}
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {tips.map((item) => (
+              <div
+                key={item.title}
+                className="p-5 bg-card border border-border rounded-2xl hover:border-gold/30 transition-colors"
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <item.icon className="h-5 w-5 text-gold" />
+                  <h4 className="font-heading font-semibold text-foreground">{item.title}</h4>
+                </div>
+                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
               </div>
-              <p className="text-sm text-muted-foreground">{t.desc}</p>
-            </motion.div>
-          ))}
-        </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

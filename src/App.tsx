@@ -13,6 +13,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import WhatsAppButton from "./components/WhatsAppButton";
+import ScrollToTop from "./components/ScrollToTop";
 import { ThemeProvider } from "next-themes";
 
 import { useEffect } from "react";
@@ -35,16 +36,19 @@ const App = () => {
           <Toaster />
           <Sonner />
           <BrowserRouter>
+            <ScrollToTop />
             <Navbar />
-            <Routes>
-              <Route path="/" element={<Index />} />
-              <Route path="/packages" element={<Packages />} />
-              <Route path="/booking" element={<Booking />} />
-              <Route path="/guide" element={<Guide />} />
-              <Route path="/about" element={<About />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
+            <main>
+              <Routes>
+                <Route path="/" element={<Index />} />
+                <Route path="/packages" element={<Packages />} />
+                <Route path="/booking" element={<Booking />} />
+                <Route path="/guide" element={<Guide />} />
+                <Route path="/about" element={<About />} />
+                <Route path="/contact" element={<Contact />} />
+                <Route path="*" element={<NotFound />} />
+              </Routes>
+            </main>
             <Footer />
             <WhatsAppButton />
           </BrowserRouter>

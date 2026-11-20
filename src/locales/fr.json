@@ -195,5 +195,11 @@
       "hotel": "Hôtel 4 Étoiles (Proche Haram)",
       "transport": "Bus Climatisé Privé"
     }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page Introuvable",
+    "desc": "La page que vous recherchez a peut-être été supprimée, renommée ou est temporairement inaccessible.",
+    "btnHome": "Retour à l'accueil"
   }
 }

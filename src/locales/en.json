@@ -195,5 +195,11 @@
       "hotel": "4-Star Hotel (Near Haram)",
       "transport": "Private AC Bus"
     }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page Not Found",
+    "desc": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "btnHome": "Return to Home"
   }
 }
