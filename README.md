@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕌 Al-Safar Travel (السفر للسياحة)
+# Al-Safar Travel (السفر للسياحة)
 ### Modern, High-Performance Umrah & Hajj Travel Platform
 
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
@@ -15,13 +15,13 @@
   A production-ready web platform for religious tourism and Umrah/Hajj pilgrimage booking. Built with an elegant Islamic-inspired aesthetic, full bi-directional (LTR & RTL) multilingual support, dark/light theme switching, and instant, zero-lag page navigation.
 </p>
 
-[✨ Live Demo](https://al-safar-travel-sigma.vercel.app) • [📖 Documentation](#table-of-contents) • [💼 Hire the Developer](#author--freelance-contact)
+[ Live Demo](https://al-safar-travel-sigma.vercel.app) • [ Documentation](#table-of-contents) • [ Hire the Developer](#author--freelance-contact)
 
 </div>
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -36,7 +36,7 @@
 
 ---
 
-## 🌟 Overview
+## Overview
 
 **Al-Safar Travel** is a bespoke front-end web application crafted for travel agencies specializing in sacred journeys (Umrah and Hajj). Designed to bridge the gap between luxury hospitality and spiritual clarity, it offers:
 
@@ -48,26 +48,26 @@ This project was built to demonstrate **high-standard commercial front-end devel
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-### 🌍 Multilingual & Bi-Directional (LTR / RTL)
+### Multilingual & Bi-Directional (LTR / RTL)
 - Seamless real-time language switcher supporting **English**, **French**, and **Arabic**.
 - Automatic dynamic direction switching (`document.documentElement.dir = 'rtl' | 'ltr'`) ensuring authentic typography, reversed icons, and culturally attuned reading flow.
 
-### 🌓 Dark / Light Theme Engine
+### Dark / Light Theme Engine
 - Custom-tailored dark and light palettes featuring Islamic-inspired emerald greens, radiant golds, and soft creams.
 - Persistent user theme preference powered by `next-themes` and CSS custom variables.
 
-### 🕌 Curated Package Catalog
+### Curated Package Catalog
 - Structured packages (**Economy**, **Standard**, **VIP**, and **Ramadan**) highlighting hotel distance from the Haram, duration, transportation, and comprehensive included services.
 - Visual badges for "Most Popular", "Premium", and "Limited" packages.
 
-### 📅 Seamless Booking & Inquiry Flow
+### Seamless Booking & Inquiry Flow
 - **One-Click Pre-Selection**: Clicking "Book This Package" on any card dynamically pre-selects the package on the booking page via URL search parameters (`/booking?package=vip`).
 - Comprehensive form validation with field requirement indicators and responsive user feedback via Sonner toast notifications.
 - Ready for Supabase data persistence with zero-configuration fallback for demonstration environments.
 
-### 📖 Step-by-Step Umrah Guide & Tips
+### Step-by-Step Umrah Guide & Tips
 - Educational interactive guide breaking down the rituals of Umrah:
   1. **Ihram (Intention)**
   2. **Tawaf (Circumambulation)**
@@ -75,18 +75,18 @@ This project was built to demonstrate **high-standard commercial front-end devel
   4. **Halq / Taqsir (Shaving / Trimming)**
 - Practical preparation advice on packing, hydration, health precautions, and Miqat guidelines.
 
-### 💬 Instant Contact & Location Map
+### Instant Contact & Location Map
 - Office information, working hours, and integrated Google Maps embed.
 - Floating quick-action **WhatsApp consultation button** with direct international dialing format.
 - Interactive contact form with automated confirmation state.
 
-### ⚡ Performance & Zero-Lag Routing
+### Performance & Zero-Lag Routing
 - **Instant route transitions**: Cleaned of heavy delayed staggers and jarring entrance delays for an immediate, responsive feel.
 - **Automatic scroll restoration**: `ScrollToTop` hook ensures every route change brings the user cleanly to the top of the viewport.
 
 ---
 
-## 💡 Front-End Engineering Highlights
+## Front-End Engineering Highlights
 
 | Practice | Implementation |
 | :--- | :--- |
@@ -99,7 +99,7 @@ This project was built to demonstrate **high-standard commercial front-end devel
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Domain | Technology | Description |
 | :--- | :--- | :--- |
@@ -116,7 +116,7 @@ This project was built to demonstrate **high-standard commercial front-end devel
 
 ---
 
-## 📁 Project Architecture
+## Project Architecture
 
 ```
 al-safar-travel/
@@ -162,7 +162,7 @@ al-safar-travel/
 
 ---
 
-## 🏁 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -210,7 +210,7 @@ The application will be available at `http://localhost:8080` (or the port specif
 
 ---
 
-## 🗄️ Database & Backend Integration (Supabase)
+## Database & Backend Integration (Supabase)
 
 If you wish to link the project to a live Supabase backend, run the following SQL queries in your [Supabase SQL Editor](https://app.supabase.com):
 
@@ -252,7 +252,7 @@ ON public.contact_submissions FOR INSERT TO public WITH CHECK (true);
 
 ---
 
-## 📜 Available Scripts
+## Available Scripts
 
 | Command | Action |
 | :--- | :--- |
@@ -265,7 +265,7 @@ ON public.contact_submissions FOR INSERT TO public WITH CHECK (true);
 
 ---
 
-## 🚢 Deployment
+## Deployment
 
 The project builds standard static HTML/JS/CSS assets ready for immediate deployment to any modern edge hosting platform:
 
@@ -284,7 +284,7 @@ The project builds standard static HTML/JS/CSS assets ready for immediate deploy
 
 ---
 
-## 👨‍💻 Author & Freelance Contact
+## Author & Freelance Contact
 
 **Front-End Web Developer** specializing in modern React, responsive design systems, and internationalized web applications.
 
